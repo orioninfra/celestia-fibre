@@ -2,6 +2,12 @@
 
 What changed on this page and why. The newest entries are at the top.
 
+## 2026-12-03: app version 11 active
+
+- App version 11 activated on Mainnet Beta on Nov 30, 2026. The first v11 block was `16375762`, at 15:51 UTC. The badge and the status note under the intro were updated.
+- Timeline: added the activation, and `v11.0.1-mocha` (Mocha only, not yet announced for mainnet).
+- Timeline: the 2.2 GB/s raise, first targeted for November, is marked as pending. There has been no provisioning notice yet.
+
 ## 2026-11-19: v11.0.0, app version 11
 
 - `v11.0.0` is an emergency, coordinated upgrade to app version 11, announced for Mainnet Beta on Nov 19, 2026. It restricts the accounts whose keys were exposed in the Keplr/Web3Auth incident. The release badge, intro and source links now point to it.
