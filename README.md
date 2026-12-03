@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/NETWORK-celestia%20mainnet%20beta-black?style=flat-square"/>
   <img src="https://img.shields.io/badge/RELEASE-v11.0.0-grey?style=flat-square"/>
-  <img src="https://img.shields.io/badge/V10-live%20since%20Oct%2020%2C%202026-grey?style=flat-square"/>
+  <img src="https://img.shields.io/badge/APP-v11%20live%20since%20Nov%2030%2C%202026-grey?style=flat-square"/>
   <a href="https://docs.celestia.org/operate/consensus-validators/fibre/"><img src="https://img.shields.io/badge/SOURCE-docs.celestia.org-lightgrey?style=flat-square"/></a>
 </p>
 
@@ -15,7 +15,7 @@
 
 Starting with app version 10, every bonded Celestia validator is expected to run a **Fibre server**: a separate data availability service that receives blob shards from clients, stores them for the retention window, and serves them back.
 
-> **v10 is live on Mainnet Beta.** It activated on Oct 20, 2026 at upgrade height `15116658`. If your Fibre server is not running and registered yet, go to [section 03](#03--after-activation-order-matters).
+> **App version 11 is live on Mainnet Beta**, since Nov 30, 2026. Fibre arrived with app version 10 on Oct 20, 2026, at upgrade height `15116658`. If your Fibre server is not running and registered yet, go to [section 03](#03--after-activation-order-matters).
 
 This page collects what we consider the right way to run it. The official docs explain *how*; this is *what to choose* and *what tends to break*. Every recommendation is based on the celestia-app `v11.0.0` documentation and Foundation notices; links are at the bottom.
 
@@ -36,7 +36,9 @@ This page collects what we consider the right way to run it. The official docs e
 | Nov 5, 2026 | **`v10.6.0` released** for Mainnet Beta, and Mocha upgraded to `v10.6.0-mocha` the same day. It is a minor update with no coordinated height, but the release asks operators to **upgrade promptly**: it brings celestia-core `v0.42.8` (consensus, p2p, mempool and RPC fixes) and Fibre escrow fixes. No config changes |
 | Nov 9, 2026 | **`v10.6.0` announced for Mainnet Beta**: [upgrade notice](https://status.celestia.org/incidents/01M70FDG0Z6ZJY6J7M04VB33NT). Upgrade **both** the consensus node and Fibre as soon as possible |
 | Nov 19, 2026 | **`v11.0.0` announced for Mainnet Beta**: [upgrade notice](https://status.celestia.org/incidents/01M7T4VX6XKB3QERTA0AEYT02D). This is an **emergency, coordinated** upgrade to **app version 11**. It restricts 41,963 accounts whose keys were exposed in the Keplr/Web3Auth incident, so they can only send funds to Web3Auth's recovery address. Install `celestia-appd` **and** `fibre` `v11.0.0`, then signal for version 11 ([section 08](#08--upgrades)). Fibre needs no config changes. Bridge and light nodes need celestia-node `v0.36.0` |
-| November (target) | possible raise to **2.2 GB/s**. The Foundation will give notice before validators must provision for it |
+| Nov 30, 2026 | **app version 11 activated on Mainnet Beta**. The first v11 block was `16375762`, at 15:51 UTC. `v11.0.0` stays the mainnet release |
+| Dec 2, 2026 | `v11.0.1-mocha` on Mocha: a patch with no coordinated height. It brings celestia-core `v0.42.11`, mempool admission rules and Fibre upload fixes, and source builds now use Go 1.26.11. **Not yet announced for Mainnet Beta**, so stay on `v11.0.0` until it is |
+| pending | the possible raise to **2.2 GB/s**, first targeted for November. As of Dec 3 there is no provisioning notice. The Foundation will give notice before validators must provision for it |
 
 Size bandwidth and disk with the Foundation's calculator sheet, not with a rule of thumb: the numbers depend on your voting power and the target throughput, and both change. Make your own copy of the sheet so you can rerun it.
 
